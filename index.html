@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Galeria de Animais</title>
+</head>
+
+<body>
+    <main>
+        <div class="div-main">
+            <h1 class="title">Galeria de Animais</h1>
+
+            <div class="box-imagem">
+                <img src="/animais.jpg" alt="" class="imagem-principal">
+            </div>
+
+            <div class="div-botoes">
+                <button id="" data-image="gato.jpg" class="btn">Gato</button>
+                <button id="" data-image="cachorro.jpg" class="btn">Cachorro</button>
+                <button id="" data-image="leao.jpg" class="btn">Leão</button>
+                <button id="" data-image="elefante.jpg" class="btn">Elefante</button>
+                <button id="" data-image="tubarao.jpg" class="btn">Tubarão</button>
+            </div>
+
+            <div class="div-details">
+                <button id="btn-modal" class="btn-details">Ver Detalhes</button>
+            </div>
+
+            <div id="modal-detalhes" class="modal-oculto">
+                <div class="modal-conteudo">
+                    <span id="fechar-modal">&times;</span>
+                    <h2 id="titulo-animal">Nome do Animal</h2>
+                    <p id="descricao-animal">Descrição do animal vai aparecer aqui.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/script.js"></script>
+
+</body>
+
+</html>
